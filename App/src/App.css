@@ -1,0 +1,134 @@
+.UpperSection{
+  background-color :black ;
+  margin: 8px;
+  padding: 8px;
+  line-height: 20px;
+  width: 70%;
+  height: auto;
+  align-items: center;
+  /* justify-content:center; */
+  /* align-content: center; */
+/* justify-items: center; */
+  
+}
+
+.div1>p{
+  color: red;
+font-size: 14px;
+}
+
+.div2{
+  
+  color: #9da1a1;
+  font-size: 12px;
+    margin-bottom: 40px;
+
+}
+.line{
+  width: 60px;
+  color: red;
+}
+
+.div3{
+  display:flex;
+gap: 20px;
+}
+
+.div4{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+  font-size: 14px;
+  margin-bottom: 10px;
+  
+}
+
+.div4 > .firstBox {
+  background-color: #2e303050;
+  width: 230px;
+  border: 0.5px solid rgb(56, 56, 52);
+    border-top: 2px solid yellow;
+  align-items: center;
+  justify-content: center;
+  justify-items: center;
+  align-content: center;
+  padding: 10px;
+}
+
+
+.div4 > .secondBox {
+   width: 230px;
+  border: 0.5px solid rgb(65, 65, 61);
+    border-top: 2px solid rgb(107, 107, 100);
+  align-items: center;
+  justify-content: center;
+  justify-items: center;
+  align-content: center;
+  padding: 10px;
+}
+
+
+.div4 > .ThirdBox {
+   width: 230px;
+  border: 0.5px solid rgb(75, 65, 58);
+    border-top: 2px solid rgb(210, 101, 12);
+  align-items: center;
+  justify-content: center;
+  justify-items: center;
+  align-content: center;
+  padding: 10px;
+}
+.div5{
+  border-left: 3px solid red;
+  width: auto;
+  height: 20px;
+  padding: 10px;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 290px;
+}
+.div5>div{
+  color: #dce4e4;
+  font-size: 12px;
+}
+
+.div6{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 15px;
+}
+
+.div6>p{
+  border: 0.5px solid rgba(255, 0, 0, 0.406);
+  font-size: 8px;
+  width: auto;
+  color: #9da1a1;
+  justify-items: center;
+  align-content: center;
+  padding: 5px;
+}
+
+
+
+.lowersection{
+  align-items: center;
+  justify-content: center;
+align-content: center;
+justify-items: center;
+  width: 70%;
+  height: auto;
+/* display: grid;
+grid-template-columns: repeat(2,1fr);
+gap: 5px; */
+}
+
+
+/* .contentgrid{
+  width: 90%;
+  height: auto;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 5px;
+
+} */
+
